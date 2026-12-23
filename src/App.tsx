@@ -39,7 +39,9 @@ function normalize(raw: any): ApodData | null {
   return {
     ...entry,
     title: stripHtml(entry.title),
-    explanation: stripHtml(entry.explanation).replace(/^Explanation:\s*/i, ""),
+    explanation: stripHtml(entry.explanation)
+      .replace(/^Explanation:\s*/i, "")
+      .replace(/\s*Tomorrow's picture:.*$/i, ""),
     copyright: stripHtml(entry.copyright || entry.credit),
   };
 }
