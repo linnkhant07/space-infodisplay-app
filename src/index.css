@@ -209,3 +209,9 @@ footer button i{
 }
 
 
+
+.errorState p{
+  opacity: 0.6;
+  padding: 1rem;
+  text-align: center;
+}
